@@ -1,0 +1,128 @@
+@media (max-width:1250px) {
+    .left {
+        position: absolute;
+        left: -140%;
+        transition: all .3s;
+        z-index: 1;
+        width: 400px;
+        background-color: black;
+        padding: 0;
+    }
+
+    .left .close img {
+        position: absolute;
+        right: 40px;
+        top: 40px;
+    }
+
+    .right {
+        width: 100vw;
+        margin: 0;
+    }
+
+    .library {
+        min-height: 95vh;
+        position: relative;
+    }
+
+    .songList {
+        min-height: 540px;
+        margin-bottom: 44px;
+    }
+
+    .playbar {
+        width: calc(100vw - 60px);
+        position: fixed;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .hamburger {
+        display: block;
+        width: 30px;
+        margin-right: 20px;
+    }
+
+    .seekBar {
+        bottom: 10px;
+        width: calc(100vw - 70px);
+
+    }
+
+    .card {
+        width: 44vw;
+    }
+
+    .cardContainer {
+        justify-content: center;
+        margin: 0;
+      max-height: 55vh;
+    }
+
+    .close {
+        display: block;
+    }
+
+
+    .songBar {
+        flex-direction: column;
+        align-items: center;
+        gap: 23px;
+    }
+
+    .songInfo,.songTime {
+        width: auto;
+        
+    }
+
+    .info div {
+        word-break: break-all;
+    }
+
+    .timevol{
+        display: flex;
+        flex-direction: column;
+        gap:13px;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+    
+
+    
+}
+
+
+@media (max-width:800px){
+  .card{
+    width: 40vw;
+  }
+
+  .cardContainer{
+    max-height: 50vh;
+  }
+
+  .playbar{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+    
+  }
+}
+
+@media (max-width:470px){
+  .card{
+    width: 90vw;
+  }
+
+
+  .playbar{
+    display: flex;
+        justify-content: center;
+        align-items: center;
+  }
+
+  .cardContainer{
+    max-height: 50vh;
+  }
+}
